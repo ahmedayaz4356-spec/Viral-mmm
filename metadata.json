@@ -1,0 +1,6 @@
+{
+  "name": "TeleVault",
+  "description": "Age-gated 18+ video directory and Telegram group bridge where uploaded videos showcase on the web and open directly inside your Telegram group.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
